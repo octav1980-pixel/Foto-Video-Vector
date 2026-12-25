@@ -8,9 +8,9 @@
 
 | | Что делает | Нужен Adobe | Скачать |
 |---|---|---|---|
-| **Фото** | Свет, цвет, кожа, небо и готовые стили | Lightroom Classic, Photoshop | [Setup_Foto.exe](https://gist.githubusercontent.com/octav1980-pixel/e9bf4233d0aabb61e364ab2ceb648d36/raw/Setup_Foto.exe) |
-| **Видео** | Монтирует ролик из ваших фото и видео под музыку | Premiere Pro, After Effects | [Setup_Video.exe](https://gist.githubusercontent.com/octav1980-pixel/a448b27ce40901657dda713945690ad7/raw/Setup_Video.exe) |
-| **Векторы** | Делает вектор из фото или рисует с нуля, файл годится для фотостоков | Illustrator | [Setup_Vector.exe](https://gist.githubusercontent.com/octav1980-pixel/822b616ccd69b81bd1d9ed4528cb684b/raw/Setup_Vector.exe) |
+| **Фото** | Свет, цвет, кожа, небо и готовые стили | Lightroom Classic, Photoshop | [Setup_Foto.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Foto.exe) |
+| **Видео** | Монтирует ролик из ваших фото и видео под музыку | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
+| **Векторы** | Делает вектор из фото или рисует с нуля, файл годится для фотостоков | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
 ## Векторы: рисует с нуля
 
