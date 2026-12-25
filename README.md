@@ -58,7 +58,26 @@
 
 ### [Поддержать картой или через PayPal на Ko-fi](https://ko-fi.com/octavprograms)
 
-<!-- КРИПТА: сюда встанет адрес кошелька -->
+<details>
+<summary><b>Криптовалютой</b></summary>
+
+| Монета | Сеть | Адрес |
+|---|---|---|
+| USDT | BNB Smart Chain (BEP20) | `0xaefda01116fbf32a5052042056838e7225c90295` |
+| BTC | Bitcoin | `12EYxA7PSdQ4LeBSE7exc59GJxeUAd1SW8` |
+| ETH | Ethereum (ERC20) | `0xaefda01116fbf32a5052042056838e7225c90295` |
+| BNB | BNB Smart Chain (BEP20) | `0xaefda01116fbf32a5052042056838e7225c90295` |
+| SOL | Solana | `H2GRKC22MzwUNyqkCseAm3ztxMq1D9xCt9XKpMqLkiRr` |
+| TRX | Tron (TRC20) | `TJJopPCmW4hmCbmigwcywcUedw7jQ6qbje` |
+| LTC | Litecoin | `LSTyEfF2oTTS7xVJD8YaVmhK2JY3gmraPb` |
+| XRP | XRP Ledger | `rNxp4h8apvRis6mJf9Sh8C6iRxfrDWN7AV`<br>**Обязательно Tag (MEMO): `505168658`** |
+| SUI | Sui | `0x2408b484f72eac1fb49abbcc7ca9212ec4f7b9070885d3caeea5940decde8f6f` |
+| BCH | Bitcoin Cash | `12EYxA7PSdQ4LeBSE7exc59GJxeUAd1SW8` |
+| ETC | Ethereum Classic | `0xaefda01116fbf32a5052042056838e7225c90295` |
+
+Отправляйте монету только в указанной сети: в другой деньги пропадут. Перевод отменить нельзя.
+
+</details>
 
 Не получается перевести? Расскажите о программах другу, это тоже помогает.
 
