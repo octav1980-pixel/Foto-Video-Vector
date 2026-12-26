@@ -14,7 +14,7 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 | **Video** | Edits a clip from your photos and videos to music | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
 | **Vector** | Turns a photo into a vector or draws from scratch, files suit stock sites | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
-> **Coming with the next update, by January 8:** the English interface and the new themes. The current download is in Russian only and updates itself.
+The interface is in English and Russian.
 
 ## Vector: draws from scratch
 
