@@ -57,6 +57,15 @@ Shown with Photo, under a minute. [Watch with music](https://github.com/octav198
 3. The installer checks the computer, picks a suitable AI and installs the rest. This can take up to an hour.
 4. The app opens in the browser. Updates then arrive by themselves.
 
+## Is it safe?
+
+- **Why Windows warns you.** The apps have no paid publisher signature, and the file is new and not widely downloaded yet. Some antivirus programs may block it by mistake for the same reason.
+- **What the installer adds.** The app itself, Python from python.org, libraries and, if the computer can run it, Ollama from ollama.com. Every step is shown in the window. No administrator rights are needed.
+- **How to check it yourself.** Before running the file, right-click it and scan it with Microsoft Defender, or upload it to [virustotal.com](https://www.virustotal.com).
+- **Where to download.** Only from this page. I am not responsible for copies from other sites.
+
+Did your antivirus stop the app? [Write to me](https://github.com/octav1980-pixel/Foto-Video-Vector/issues/new) which one it was and what it showed.
+
 ## Your photos
 
 The app only reads your originals and saves the result separately. The author does not receive your photos.
