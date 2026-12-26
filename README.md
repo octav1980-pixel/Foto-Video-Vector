@@ -6,7 +6,7 @@ English · **[Русский](README.ru.md)**
 
 You choose the pictures and a style, the app does the rest: it opens Adobe, edits, checks the result and saves the finished files.
 
-**Everything is free and every feature is included. No ads, no subscription.**
+**The apps are free. No ads, no subscription.**
 
 | | What it does | Adobe needed | Download |
 |---|---|---|---|
@@ -18,7 +18,7 @@ The interface is in English and Russian.
 
 ## Vector: draws from scratch
 
-![Lighthouse, neon, winter village, meadow, waves, city](images/vektory.jpg)
+![Lighthouse, tree at dawn, winter village, meadow, waves, mountains](images/vektory.jpg)
 
 Every drawing is new: the view, colors and details change.
 
