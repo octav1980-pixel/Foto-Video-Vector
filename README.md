@@ -8,6 +8,8 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 **The apps are free. No ads, no subscription.**
 
+> 🔔 **Next update: around January 9, 2027.** The apps are updated about every two weeks. No need to download again, updates arrive by themselves.
+
 | | What it does | Adobe needed | Download |
 |---|---|---|---|
 | **Photo** | Light, color, skin, sky and ready-made styles | Lightroom Classic, Photoshop | [Setup_Foto.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Foto.exe) |
