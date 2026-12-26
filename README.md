@@ -8,6 +8,8 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 **The apps are free. No ads, no subscription.**
 
+> 🌱 **The apps are new.** There are only a few styles and effects so far, and you may run into bugs. I keep working on them. Something missing or broken? [Write to me](https://github.com/octav1980-pixel/Foto-Video-Vector/issues/new).
+
 > 🔔 **Next update: around January 9, 2027.** The apps are updated about every two weeks. No need to download again, updates arrive by themselves. Vector gets a new style: "Fog and one color".
 
 ![New style "Fog and one color": the photo and the finished vector next to it](images/tuman.jpg)
@@ -45,6 +47,10 @@ Paintings by Raphael and Leonardo da Vinci are used as examples.
 - Internet during installation
 
 ## How to install
+
+[![Video: download, install and edit your first photo](images/kak_en.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/getting_started_en.mp4)
+
+Shown with Photo, under a minute. [Watch with music](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/getting_started_en.mp4). Video and Vector install the same way.
 
 1. Download the file you need and run it.
 2. Windows may warn that the publisher is unknown: the file has no paid signature yet. If you downloaded it from this page, click **More info**, then **Run anyway**.
