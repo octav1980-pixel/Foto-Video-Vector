@@ -54,8 +54,9 @@ Shown with Photo, under a minute. [Watch with music](https://github.com/octav198
 
 1. Download the file you need and run it.
 2. Windows may warn that the publisher is unknown: the file has no paid signature yet. If you downloaded it from this page, click **More info**, then **Run anyway**.
-3. The installer checks the computer, picks a suitable AI and installs the rest. This can take up to an hour.
-4. The app opens in the browser. Updates then arrive by themselves.
+3. In the setup window click **Next**, then **I Agree**.
+4. The installer checks the computer, picks a suitable AI and installs the rest. This can take up to an hour.
+5. The app opens in the browser. Updates then arrive by themselves.
 
 ## Is it safe?
 
