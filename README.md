@@ -1,71 +1,75 @@
-![Фото, Видео, Векторы](images/shapka.jpg)
+![Photo, Video, Vector](images/shapka_en.jpg)
 
-# Фото, Видео и Векторы
+English · **[Русский](README.ru.md)**
 
-Вы выбираете снимки и стиль, остальное делает программа: сама открывает Adobe, обрабатывает, проверяет результат и сохраняет готовые файлы.
+# Photo, Video and Vector: free AI apps for Adobe
 
-**Всё бесплатно, доступны все функции. Без рекламы и подписки.**
+You choose the pictures and a style, the app does the rest: it opens Adobe, edits, checks the result and saves the finished files.
 
-| | Что делает | Нужен Adobe | Скачать |
+**Everything is free and every feature is included. No ads, no subscription.**
+
+| | What it does | Adobe needed | Download |
 |---|---|---|---|
-| **Фото** | Свет, цвет, кожа, небо и готовые стили | Lightroom Classic, Photoshop | [Setup_Foto.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Foto.exe) |
-| **Видео** | Монтирует ролик из ваших фото и видео под музыку | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
-| **Векторы** | Делает вектор из фото или рисует с нуля, файл годится для фотостоков | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
+| **Photo** | Light, color, skin, sky and ready-made styles | Lightroom Classic, Photoshop | [Setup_Foto.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Foto.exe) |
+| **Video** | Edits a clip from your photos and videos to music | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
+| **Vector** | Turns a photo into a vector or draws from scratch, files suit stock sites | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
-## Векторы: рисует с нуля
+The interface is in English and Russian.
 
-![Маяк, неон, зимняя деревня, луг, волны, город](images/vektory.jpg)
+## Vector: draws from scratch
 
-Каждый рисунок новый: меняются вид, цвета и детали.
+![Lighthouse, neon, winter village, meadow, waves, city](images/vektory.jpg)
 
-## Векторы: из портрета
+Every drawing is new: the view, colors and details change.
 
-![Портреты в разных стилях](images/portrety.jpg)
+## Vector: from a portrait
 
-Для примера взяты картины Рафаэля и Леонардо да Винчи.
+![Portraits in different styles](images/portrety.jpg)
 
-## Восемь тем оформления
+Paintings by Raphael and Leonardo da Vinci are used as examples.
 
-![Светлая, Студия, Космос, Неон, Реактор, Голограмма, Стекло, Лагуна](images/temy.jpg)
+## Fourteen themes
 
-## Что нужно
+![Themes: Garden, Aurora, Sunset, Autumn, Rain, Aquarium, Bonsai, Photo studio, Winter](images/temy.jpg)
 
-- Windows 10 или 11, 64-битная
-- Память от 8 ГБ, лучше 16 ГБ и больше
-- Свободное место от 12 ГБ, а со своим ИИ больше
-- Программы Adobe из таблицы: их вы ставите сами, у них своя подписка
-- Интернет во время установки
+## What you need
 
-## Как поставить
+- 64-bit Windows 10 or 11
+- 8 GB of memory, 16 GB or more is better
+- 12 GB of free space, more with the built-in AI
+- The Adobe apps from the table: you install them yourself, they have their own subscription
+- Internet during installation
 
-1. Скачайте нужный файл и запустите его.
-2. Windows может предупредить, что издатель неизвестен: у файла пока нет платной подписи. Если скачали его с этой страницы, нажмите **Подробнее**, потом **Выполнить в любом случае**.
-3. Установщик проверит компьютер, подберёт под него ИИ и поставит остальное. Это может занять до часа.
-4. Программа откроется в браузере. Обновления потом приходят сами.
+## How to install
 
-## Ваши фото
+1. Download the file you need and run it.
+2. Windows may warn that the publisher is unknown: the file has no paid signature yet. If you downloaded it from this page, click **More info**, then **Run anyway**.
+3. The installer checks the computer, picks a suitable AI and installs the rest. This can take up to an hour.
+4. The app opens in the browser. Updates then arrive by themselves.
 
-Оригиналы программа только читает, результат сохраняет отдельно. Автор ваши фото не получает.
+## Your photos
 
-Если вы сами вставите ключи облачных ИИ (Gemini и других), программа будет отправлять им уменьшенные снимки для оценки и подсказок.
+The app only reads your originals and saves the result separately. The author does not receive your photos.
 
-## Условия
+If you add your own keys of cloud AIs (Gemini and others), the app sends them reduced pictures for rating and advice.
 
-Программами можно бесплатно пользоваться дома и на работе, а сделанные в них фото, видео и векторы ваши. Продавать программы, переделывать их и выкладывать в других местах нельзя, делитесь ссылкой на эту страницу. Полный текст: [лицензия](LICENSE.md).
+## Terms
 
-## Поддержать автора
+You may use the apps for free at home and at work, and the photos, videos and vectors you make are yours. Selling the apps, modifying them or publishing them elsewhere is not allowed, please share the link to this page. Full text: [license](LICENSE.md).
 
-Я делаю эти программы один и раздаю бесплатно. Если они сберегли вам время, помогите им расти: поддержка помогает выпускать новые стили и быстрее исправлять ошибки.
+## Support the author
 
-- **Любая сумма:** большое спасибо, ваше имя в списке «Спасибо», если захотите, и зелёная кнопка в программах на месяц. $3 тоже помогают.
-- **От $10:** ещё голос, какой стиль сделать следующим.
+I make these apps alone and give them away for free. If they saved you time, help them grow: your support helps me release new styles and fix bugs faster.
 
-### [Поддержать картой или через PayPal на Ko-fi](https://ko-fi.com/octavprograms)
+- **Any amount:** a big thank you, your name in the “Thanks” list if you like, and a green button in the apps for a month. $3 helps too.
+- **From $10:** also a vote on which style to make next.
+
+### [Support by card or PayPal on Ko-fi](https://ko-fi.com/octavprograms)
 
 <details>
-<summary><b>Криптовалютой</b></summary>
+<summary><b>Crypto</b></summary>
 
-| Монета | Сеть | Адрес |
+| Coin | Network | Address |
 |---|---|---|
 | USDT | BNB Smart Chain (BEP20) | `0xaefda01116fbf32a5052042056838e7225c90295` |
 | BTC | Bitcoin | `12EYxA7PSdQ4LeBSE7exc59GJxeUAd1SW8` |
@@ -78,16 +82,14 @@
 | BCH | Bitcoin Cash | `12EYxA7PSdQ4LeBSE7exc59GJxeUAd1SW8` |
 | ETC | Ethereum Classic | `0xaefda01116fbf32a5052042056838e7225c90295` |
 
-Отправляйте монету только в указанной сети: в другой деньги пропадут. Перевод отменить нельзя.
+Send a coin only on the network shown: on another one the money is lost. A transfer cannot be undone.
 
 </details>
 
-Не получается перевести? Расскажите о программах другу, это тоже помогает.
+Can't send money? Tell a friend about the apps, that helps too.
 
 
 
 ---
 
-*In short:* three free Windows programs that edit photos, cut videos and draw vectors in your own Adobe apps. The interface is in Russian.
-
-© 2026 Octav. Adobe, Lightroom, Photoshop, Premiere Pro, After Effects и Illustrator принадлежат компании Adobe. Эти программы с ней не связаны.
+© 2026 Octav. Adobe, Lightroom, Photoshop, Premiere Pro, After Effects and Illustrator belong to Adobe. These apps are not affiliated with Adobe.
