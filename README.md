@@ -8,7 +8,9 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 **The apps are free. No ads, no subscription.**
 
-> 🔔 **Next update: around January 9, 2027.** The apps are updated about every two weeks. No need to download again, updates arrive by themselves.
+> 🔔 **Next update: around January 9, 2027.** The apps are updated about every two weeks. No need to download again, updates arrive by themselves. Vector gets a new style: "Fog and one color".
+
+![New style "Fog and one color": the photo and the finished vector next to it](images/tuman.jpg)
 
 | | What it does | Adobe needed | Download |
 |---|---|---|---|
