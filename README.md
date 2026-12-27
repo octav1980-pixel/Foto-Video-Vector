@@ -24,6 +24,10 @@ The interface is in English and Russian.
 
 ## What’s new
 
+### Version 1.2.2 · December 27, 2026
+
+- Bug fixes.
+
 ### Version 1.2.1 · December 27, 2026
 
 - Fixed: an update no longer rolls back if you press the app shortcut again right after it.
@@ -96,6 +100,7 @@ This is only for statistics: it shows me how many people use the apps, so I can 
 
 - It is safe. The app sends only its own name and a random number.
 - It does not send your name, email, photos, files or keys. The counter does not record your internet address.
+- If your provider does not open the counter address, the same message goes through Google.
 - It starts only after you press "OK". You can turn it off in Settings, and the number is erased at once.
 - If you do not open the app for 30 days, the record is deleted by itself.
 
