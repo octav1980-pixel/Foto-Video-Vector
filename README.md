@@ -28,7 +28,7 @@ Three clips, half a minute each. Click a picture.
 
 | Photo | Video | Vector |
 |---|---|---|
-| [![Clip: how the Photo app works](images/kak_foto_en.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_foto_en.mp4) | [![Clip: how the Video app works](images/kak_video_en.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_video_en.mp4) | [![Clip: how the Vector app works](images/kak_vector_en.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_vector_en.mp4) |
+| [![Clip: how the Photo app works](images/kak_foto_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_foto_en.mp4) | [![Clip: how the Video app works](images/kak_video_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_video_en.mp4) | [![Clip: how the Vector app works](images/kak_vector_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_vector_en.mp4) |
 
 ## Photo: before and after
 
@@ -38,9 +38,9 @@ On the left is the picture before editing, on the right is the app’s result. Y
 
 ## Video: a clip from your photos
 
-[![Part of a clip the app made from 12 autumn photos](images/video_primer.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4)
+[![Part of a clip the app made from 12 autumn photos](images/video_primer.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/video_primer.mp4)
 
-The app made this clip by itself from 12 photos: the order, movement, transitions and music. [Watch it in full with music, 31 seconds](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4). Music in the clip: AtlasAudio.
+The app made this clip by itself from 12 photos: the order, movement, transitions and music. [Watch it in full with music, 31 seconds](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/video_primer.mp4). Music in the clip: AtlasAudio.
 
 ## What’s new
 
@@ -89,9 +89,9 @@ Paintings by Raphael and Leonardo da Vinci are used as examples.
 
 ## How to install
 
-[![Video: download, install and edit your first photo](images/kak_en.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/getting_started_en.mp4)
+[![Video: download, install and edit your first photo](images/kak_en.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/getting_started_en.mp4)
 
-Shown with Photo, under a minute. [Watch with music](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/getting_started_en.mp4). Video and Vector install the same way.
+Shown with Photo, under a minute. [Watch with music](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/getting_started_en.mp4). Video and Vector install the same way.
 
 1. Download the file you need and run it.
 2. Windows may warn that the publisher is unknown: the file has no paid signature yet. If you downloaded it from this page, click **More info**, then **Run anyway**.

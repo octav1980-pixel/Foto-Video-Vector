@@ -28,7 +28,7 @@
 
 | Фото | Видео | Векторы |
 |---|---|---|
-| [![Ролик: как работает программа «Фото»](images/kak_foto_ru.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_foto_ru.mp4) | [![Ролик: как работает программа «Видео»](images/kak_video_ru.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_video_ru.mp4) | [![Ролик: как работает программа «Векторы»](images/kak_vector_ru.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_vector_ru.mp4) |
+| [![Ролик: как работает программа «Фото»](images/kak_foto_ru.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_foto_ru.mp4) | [![Ролик: как работает программа «Видео»](images/kak_video_ru.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_video_ru.mp4) | [![Ролик: как работает программа «Векторы»](images/kak_vector_ru.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_vector_ru.mp4) |
 
 ## Фото: до и после
 
@@ -38,9 +38,9 @@
 
 ## Видео: ролик из ваших фото
 
-[![Отрывок ролика, который программа собрала из 12 осенних снимков](images/video_primer.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4)
+[![Отрывок ролика, который программа собрала из 12 осенних снимков](images/video_primer.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/video_primer.mp4)
 
-Этот ролик программа собрала сама из 12 фотографий: порядок кадров, движение, переходы и музыка. [Смотреть целиком с музыкой, 31 секунда](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4). Музыка в ролике: AtlasAudio.
+Этот ролик программа собрала сама из 12 фотографий: порядок кадров, движение, переходы и музыка. [Смотреть целиком с музыкой, 31 секунда](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/video_primer.mp4). Музыка в ролике: AtlasAudio.
 
 ## Что нового
 
@@ -89,9 +89,9 @@
 
 ## Как поставить
 
-[![Видео: как скачать, поставить и обработать первое фото](images/kak_ru.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_nachat_ru.mp4)
+[![Видео: как скачать, поставить и обработать первое фото](images/kak_ru.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_nachat_ru.mp4)
 
-На примере «Фото», меньше минуты. [Смотреть с музыкой](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_nachat_ru.mp4). «Видео» и «Векторы» ставятся так же.
+На примере «Фото», меньше минуты. [Смотреть с музыкой](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_nachat_ru.mp4). «Видео» и «Векторы» ставятся так же.
 
 1. Скачайте нужный файл и запустите его.
 2. Windows может предупредить, что издатель неизвестен: у файла пока нет платной подписи. Если скачали его с этой страницы, нажмите **Подробнее**, потом **Выполнить в любом случае**.
