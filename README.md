@@ -44,6 +44,10 @@ The app made this clip by itself from 12 photos: the order, movement, transition
 
 ## What’s new
 
+### Version 1.2.3 · December 27, 2026
+
+- **Photo.** Small improvements to the photo editing tips.
+
 ### Version 1.2.2 · December 27, 2026
 
 - Bug fixes.
@@ -59,9 +63,14 @@ The app made this clip by itself from 12 photos: the order, movement, transition
 - The version number and the “What’s new” list are now shown in the app, at the top and in Settings.
 - A people counter, for statistics only. It is safe: it sends the app name and a random number, no personal data. It starts only if you press “OK”, and you can turn it off in Settings.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
 ### Version 1.1 · December 27, 2026
 
 - The “Error” button in the bottom bar: write what broke or what is missing. I will reply within 24 hours.
+
+</details>
 
 ## Vector: draws from scratch
 
