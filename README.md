@@ -24,6 +24,11 @@ The interface is in English and Russian.
 
 ## What’s new
 
+### Version 1.2.1 · December 27, 2026
+
+- Fixed: an update no longer rolls back if you press the app shortcut again right after it.
+- Updates arrive faster: they no longer wait for a long training to finish.
+
 ### Version 1.2 · December 27, 2026
 
 - The tiles with computer readings now stand in an even block. The “Hide the tiles” button removes them if they get in the way, on the computer and on the phone.
