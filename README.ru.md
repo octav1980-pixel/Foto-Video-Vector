@@ -22,6 +22,14 @@
 | **Видео** | Монтирует ролик из ваших фото и видео под музыку | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
 | **Векторы** | Делает вектор из фото или рисует с нуля, файл годится для фотостоков | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
+## Как это работает
+
+Три ролика по полминуты. Нажмите на картинку.
+
+| Фото | Видео | Векторы |
+|---|---|---|
+| [![Ролик: как работает программа «Фото»](images/kak_foto_ru.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_foto_ru.mp4) | [![Ролик: как работает программа «Видео»](images/kak_video_ru.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_video_ru.mp4) | [![Ролик: как работает программа «Векторы»](images/kak_vector_ru.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_vector_ru.mp4) |
+
 ## Фото: до и после
 
 ![Три пары снимков: слева до обработки, справа после](images/foto_do_posle.jpg)

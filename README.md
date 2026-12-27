@@ -22,6 +22,14 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 The interface is in English and Russian.
 
+## How it works
+
+Three clips, half a minute each. Click a picture.
+
+| Photo | Video | Vector |
+|---|---|---|
+| [![Clip: how the Photo app works](images/kak_foto_en.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_foto_en.mp4) | [![Clip: how the Video app works](images/kak_video_en.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_video_en.mp4) | [![Clip: how the Vector app works](images/kak_vector_en.jpg)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/kak_vector_en.mp4) |
+
 ## Photo: before and after
 
 ![Three pairs of pictures: before editing on the left, after on the right](images/foto_do_posle.jpg)
