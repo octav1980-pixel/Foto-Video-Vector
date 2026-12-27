@@ -22,6 +22,18 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 The interface is in English and Russian.
 
+## Photo: before and after
+
+![Three pairs of pictures: before editing on the left, after on the right](images/foto_do_posle.jpg)
+
+On the left is the picture before editing, on the right is the app’s result. You choose the style.
+
+## Video: a clip from your photos
+
+[![Part of a clip the app made from 12 autumn photos](images/video_primer.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4)
+
+The app made this clip by itself from 12 photos: the order, movement, transitions and music. [Watch it in full with music, 31 seconds](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4). Music in the clip: AtlasAudio.
+
 ## What’s new
 
 ### Version 1.2.2 · December 27, 2026

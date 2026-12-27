@@ -22,6 +22,18 @@
 | **Видео** | Монтирует ролик из ваших фото и видео под музыку | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
 | **Векторы** | Делает вектор из фото или рисует с нуля, файл годится для фотостоков | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
+## Фото: до и после
+
+![Три пары снимков: слева до обработки, справа после](images/foto_do_posle.jpg)
+
+Слева снимок до обработки, справа результат программы. Стиль выбираете вы.
+
+## Видео: ролик из ваших фото
+
+[![Отрывок ролика, который программа собрала из 12 осенних снимков](images/video_primer.webp)](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4)
+
+Этот ролик программа собрала сама из 12 фотографий: порядок кадров, движение, переходы и музыка. [Смотреть целиком с музыкой, 31 секунда](https://github.com/octav1980-pixel/Foto-Video-Vector/blob/main/video/video_primer.mp4). Музыка в ролике: AtlasAudio.
+
 ## Что нового
 
 ### Версия 1.2.2 · 27 декабря 2026
