@@ -1,0 +1,35 @@
+name: Ответ людям
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  otvet:
+    if: github.event.issue.user.login != github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          RU: |
+            Здравствуйте! Спасибо, что написали. Сообщение получено, я отвечу в течение 24 часов.
+
+            Если вспомните подробности (что нажали и что увидели), допишите их здесь, так я исправлю быстрее.
+
+            Octav
+
+            <sub>Это автоматический ответ.</sub>
+          EN: |
+            Hello! Thank you for writing. Your message has been received, and I will reply within 24 hours.
+
+            If you remember any details (what you clicked and what you saw), please add them here, it helps me fix it faster.
+
+            Octav
+
+            <sub>This is an automatic reply.</sub>
+        run: |
+          L=$(jq -r '((.issue.body // "") | split("---")[0]) | if test("[а-яё]"; "i") then "ru" else "en" end' "$GITHUB_EVENT_PATH")
+          if [ "$L" = ru ]; then T="$RU"; else T="$EN"; fi
+          gh issue comment "$NUM" -R "$REPO" -b "$T"
