@@ -22,6 +22,18 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 The interface is in English and Russian.
 
+## What’s new
+
+### Version 1.2 · December 27, 2026
+
+- The tiles with computer readings now stand in an even block. The “Hide the tiles” button removes them if they get in the way, on the computer and on the phone.
+- The version number and the “What’s new” list are now shown in the app, at the top and in Settings.
+- A people counter, for statistics only. It is safe: it sends the app name and a random number, no personal data. It starts only if you press “OK”, and you can turn it off in Settings.
+
+### Version 1.1 · December 27, 2026
+
+- The “Error” button in the bottom bar: write what broke or what is missing. I will reply within 24 hours.
+
 ## Vector: draws from scratch
 
 ![Lighthouse, tree at dawn, winter village, meadow, waves, mountains](images/vektory.jpg)
@@ -72,6 +84,15 @@ Did your antivirus stop the app? [Write to me](https://github.com/octav1980-pixe
 The app only reads your originals and saves the result separately. The author does not receive your photos.
 
 If you add your own keys of cloud AIs (Gemini and others), the app sends them reduced pictures for rating and advice.
+
+## People counter
+
+This is only for statistics: it shows me how many people use the apps, so I can keep developing them.
+
+- It is safe. The app sends only its own name and a random number.
+- It does not send your name, email, photos, files or keys. The counter does not record your internet address.
+- It starts only after you press "OK". You can turn it off in Settings, and the number is erased at once.
+- If you do not open the app for 30 days, the record is deleted by itself.
 
 ## Terms
 
