@@ -18,6 +18,8 @@
 | **Видео** | Монтирует ролик из ваших фото и видео под музыку | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
 | **Векторы** | Делает вектор из фото или рисует с нуля, файл годится для фотостоков | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
+> 🔒 **Скачивайте программы только на этой странице.** Копии с других сайтов могут быть изменены и опасны. Автор программ Octav, другие сайты их не распространяют.
+
 Программы работают на русском и английском.
 
 > 🌱 **Программы новые.** Стилей и эффектов пока немного, встречаются ошибки. Я продолжаю над ними работать. Чего-то не хватает или что-то сломалось? [Напишите мне](https://github.com/octav1980-pixel/Foto-Video-Vector/issues/new).

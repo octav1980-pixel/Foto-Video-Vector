@@ -18,6 +18,8 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 | **Video** | Edits a clip from your photos and videos to music | Premiere Pro, After Effects | [Setup_Video.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Video.exe) |
 | **Vector** | Turns a photo into a vector or draws from scratch, files suit stock sites | Illustrator | [Setup_Vector.exe](https://github.com/octav1980-pixel/Foto-Video-Vector/releases/download/setup/Setup_Vector.exe) |
 
+> 🔒 **Download the apps only from this page.** Copies on other sites may be modified and unsafe. The author is Octav, and no other site distributes the apps.
+
 The interface is in English and Russian.
 
 > 🌱 **The apps are new.** There are only a few styles and effects so far, and you may run into bugs. I keep working on them. Something missing or broken? [Write to me](https://github.com/octav1980-pixel/Foto-Video-Vector/issues/new).
