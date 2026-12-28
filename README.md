@@ -56,6 +56,13 @@ The app made this clip by itself from 12 photos: the order, movement, transition
 
 ## What’s new
 
+### Version 1.2.4 · December 28, 2026
+
+- New look: choosing photos and videos is now on the first screen, and the computer readings are in one line. Press “Details” to see them all.
+- “Tasks” and “Results” are now one page, “Works”: what is being done now is at the top, finished works are below.
+- **Vector.** Two tabs on the home page: “Draw from scratch” and “Make from a photo”. “Works” now shows the pictures themselves.
+- The “AI” page is shorter: one line per service, press it for details. In Settings, the AI keys have their own tab.
+
 ### Version 1.2.3 · December 27, 2026
 
 - **Photo.** Small improvements to the photo editing tips.
@@ -69,14 +76,14 @@ The app made this clip by itself from 12 photos: the order, movement, transition
 - Fixed: an update no longer rolls back if you press the app shortcut again right after it.
 - Updates arrive faster: they no longer wait for a long training to finish.
 
+<details>
+<summary><b>Earlier versions</b></summary>
+
 ### Version 1.2 · December 27, 2026
 
 - The tiles with computer readings now stand in an even block. The “Hide the tiles” button removes them if they get in the way, on the computer and on the phone.
 - The version number and the “What’s new” list are now shown in the app, at the top and in Settings.
 - A people counter, for statistics only. It is safe: it sends the app name and a random number, no personal data. It starts only if you press “OK”, and you can turn it off in Settings.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 ### Version 1.1 · December 27, 2026
 
