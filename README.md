@@ -8,11 +8,9 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 **The apps are free. No ads, no subscription.**
 
-> 🌱 **The apps are new.** There are only a few styles and effects so far, and you may run into bugs. I keep working on them. Something missing or broken? [Write to me](https://github.com/octav1980-pixel/Foto-Video-Vector/issues/new).
+**[Download](#download)** · [How it works](#how-it-works) · [How to install](#how-to-install) · [Is it safe?](#is-it-safe) · [What’s new](#whats-new)
 
-> 🔔 **Next update: around January 9, 2027.** The apps are updated about every two weeks. No need to download again, updates arrive by themselves. Vector gets a new style: "Fog and one color".
-
-![New style "Fog and one color": the photo and the finished vector next to it](images/tuman.jpg)
+## Download
 
 | | What it does | Adobe needed | Download |
 |---|---|---|---|
@@ -22,13 +20,19 @@ You choose the pictures and a style, the app does the rest: it opens Adobe, edit
 
 The interface is in English and Russian.
 
+> 🌱 **The apps are new.** There are only a few styles and effects so far, and you may run into bugs. I keep working on them. Something missing or broken? [Write to me](https://github.com/octav1980-pixel/Foto-Video-Vector/issues/new).
+
+> 🔔 **Next update: around January 9, 2027.** The apps are updated about every two weeks. No need to download again, updates arrive by themselves. Vector gets a new style: "Fog and one color".
+
+![New style "Fog and one color": the photo and the finished vector next to it](images/tuman.jpg)
+
 ## How it works
 
 Three clips, half a minute each. Click a picture.
 
 | Photo | Video | Vector |
 |---|---|---|
-| [![Clip: how the Photo app works](images/kak_foto_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_foto_en.mp4) | [![Clip: how the Video app works](images/kak_video_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_video_en.mp4) | [![Clip: how the Vector app works](images/kak_vector_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_vector_en.mp4) |
+| [![Clip: how the Photo app works](images/kak_foto_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_foto_en_2.mp4) | [![Clip: how the Video app works](images/kak_video_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_video_en_2.mp4) | [![Clip: how the Vector app works](images/kak_vector_en.jpg)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/kak_vector_en_2.mp4) |
 
 ## Photo: before and after
 
@@ -54,43 +58,6 @@ See how he edits photos in his own lessons (in Russian): [Sergio Korsar's websit
 
 The app made this clip by itself from 12 photos: the order, movement, transitions and music. [Watch it in full with music, 31 seconds](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/video_primer.mp4). Music in the clip: AtlasAudio.
 
-## What’s new
-
-### Version 1.2.4 · December 28, 2026
-
-- New look: choosing photos and videos is now on the first screen, and the computer readings are in one line. Press “Details” to see them all.
-- “Tasks” and “Results” are now one page, “Works”: what is being done now is at the top, finished works are below.
-- **Vector.** Two tabs on the home page: “Draw from scratch” and “Make from a photo”. “Works” now shows the pictures themselves.
-- The “AI” page is shorter: one line per service, press it for details. In Settings, the AI keys have their own tab.
-
-### Version 1.2.3 · December 27, 2026
-
-- **Photo.** Small improvements to the photo editing tips.
-
-### Version 1.2.2 · December 27, 2026
-
-- Bug fixes.
-
-### Version 1.2.1 · December 27, 2026
-
-- Fixed: an update no longer rolls back if you press the app shortcut again right after it.
-- Updates arrive faster: they no longer wait for a long training to finish.
-
-<details>
-<summary><b>Earlier versions</b></summary>
-
-### Version 1.2 · December 27, 2026
-
-- The tiles with computer readings now stand in an even block. The “Hide the tiles” button removes them if they get in the way, on the computer and on the phone.
-- The version number and the “What’s new” list are now shown in the app, at the top and in Settings.
-- A people counter, for statistics only. It is safe: it sends the app name and a random number, no personal data. It starts only if you press “OK”, and you can turn it off in Settings.
-
-### Version 1.1 · December 27, 2026
-
-- The “Error” button in the bottom bar: write what broke or what is missing. I will reply within 24 hours.
-
-</details>
-
 ## Vector: draws from scratch
 
 ![Lighthouse, tree at dawn, winter village, meadow, waves, mountains](images/vektory.jpg)
@@ -103,10 +70,6 @@ Every drawing is new: the view, colors and details change.
 
 Paintings by Raphael and Leonardo da Vinci are used as examples.
 
-## Fourteen themes
-
-![Themes: Garden, Aurora, Sunset, Autumn, Rain, Aquarium, Bonsai, Photo studio, Winter](images/temy.jpg)
-
 ## What you need
 
 - 64-bit Windows 10 or 11
@@ -117,9 +80,9 @@ Paintings by Raphael and Leonardo da Vinci are used as examples.
 
 ## How to install
 
-[![Video: download, install and edit your first photo](images/kak_en.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/getting_started_en.mp4)
+[![Video: download, install and edit your first photo](images/kak_en_2.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/getting_started_en_2.mp4)
 
-Shown with Photo, under a minute. [Watch with music](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/getting_started_en.mp4). Video and Vector install the same way.
+Shown with Photo, under a minute. [Watch with music](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/getting_started_en_2.mp4). Video and Vector install the same way.
 
 1. Download the file you need and run it.
 2. Windows may warn that the publisher is unknown: the file has no paid signature yet. If you downloaded it from this page, click **More info**, then **Run anyway**.
@@ -142,15 +105,61 @@ The app only reads your originals and saves the result separately. The author do
 
 If you add your own keys of cloud AIs (Gemini and others), the app sends them reduced pictures for rating and advice.
 
+## Fourteen themes
+
+![Themes: Garden, Aurora, Sunset, Autumn, Rain, Aquarium, Bonsai, Photo studio, Winter](images/temy.jpg)
+
+## What’s new
+
+### Version 1.2.4 · December 28, 2026
+
+- New look: choosing photos and videos is now on the first screen, and the computer readings are in one line. Press “Details” to see them all.
+- “Tasks” and “Results” are now one page, “Works”: what is being done now is at the top, finished works are below.
+- **Vector.** Two tabs on the home page: “Draw from scratch” and “Make from a photo”. “Works” now shows the pictures themselves.
+- The “AI” page is shorter: one line per service, press it for details. In Settings, the AI keys have their own tab.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
+### Version 1.2.3 · December 27, 2026
+
+- **Photo.** Small improvements to the photo editing tips.
+
+### Version 1.2.2 · December 27, 2026
+
+- Bug fixes.
+
+### Version 1.2.1 · December 27, 2026
+
+- Fixed: an update no longer rolls back if you press the app shortcut again right after it.
+- Updates arrive faster: they no longer wait for a long training to finish.
+
+### Version 1.2 · December 27, 2026
+
+- The tiles with computer readings now stand in an even block. The “Hide the tiles” button removes them if they get in the way, on the computer and on the phone.
+- The version number and the “What’s new” list are now shown in the app, at the top and in Settings.
+- A people counter, for statistics only. It is safe: it sends the app name and a random number, no personal data. It starts only if you press “OK”, and you can turn it off in Settings.
+
+### Version 1.1 · December 27, 2026
+
+- The “Error” button in the bottom bar: write what broke or what is missing. I will reply within 24 hours.
+
+</details>
+
 ## People counter
 
 This is only for statistics: it shows me how many people use the apps, so I can keep developing them.
+
+<details>
+<summary><b>What exactly is sent</b></summary>
 
 - It is safe. The app sends only its own name and a random number.
 - It does not send your name, email, photos, files or keys. The counter does not record your internet address.
 - If your provider does not open the counter address, the same message goes through Google.
 - It starts only after you press "OK". You can turn it off in Settings, and the number is erased at once.
 - If you do not open the app for 30 days, the record is deleted by itself.
+
+</details>
 
 ## Terms
 
