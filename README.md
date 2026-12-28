@@ -137,7 +137,7 @@ This is only for statistics: it shows me how many people use the apps, so I can 
 
 I learned photo editing from the lessons of **Sergio Korsar**, and the Photo app is based on them. Thanks to the author for his permission!
 
-[Sergio Korsar’s website](https://sergkorsar.ru) · [YouTube channel](https://youtube.com/@SergioKorsar)
+[Sergio Korsar’s website](https://sergkorsar.ru) · [YouTube channel](https://www.youtube.com/@sergkorsar)
 
 ## Terms
 

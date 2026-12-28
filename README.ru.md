@@ -137,7 +137,7 @@
 
 Обработке фото я учился по урокам **Sergio Korsar**, на них основана программа «Фото». Спасибо автору за разрешение!
 
-[Сайт Sergio Korsar](https://sergkorsar.ru) · [YouTube-канал](https://youtube.com/@SergioKorsar)
+[Сайт Sergio Korsar](https://sergkorsar.ru) · [YouTube-канал](https://www.youtube.com/@sergkorsar)
 
 ## Условия
 
