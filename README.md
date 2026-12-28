@@ -133,6 +133,12 @@ This is only for statistics: it shows me how many people use the apps, so I can 
 - It starts only after you press "OK". You can turn it off in Settings, and the number is erased at once.
 - If you do not open the app for 30 days, the record is deleted by itself.
 
+## Whose lessons it is based on
+
+I learned photo editing from the lessons of **Sergio Korsar**, and the Photo app is based on them. Thanks to the author for his permission!
+
+[Sergio Korsar’s website](https://sergkorsar.ru) · [YouTube channel](https://youtube.com/@SergioKorsar)
+
 ## Terms
 
 You may use the apps for free at home and at work, and the photos, videos and vectors you make are yours. Selling the apps, modifying them or publishing them elsewhere is not allowed, please share the link to this page. Full text: [license](LICENSE.md).
