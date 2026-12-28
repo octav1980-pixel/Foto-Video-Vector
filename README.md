@@ -111,15 +111,19 @@ If you add your own keys of cloud AIs (Gemini and others), the app sends them re
 
 ## What’s new
 
+### Version 1.2.5 · December 28, 2026
+
+- Fixed: no more empty “Latest works” card, the top line is aligned with the windows on a large screen, and while the app is working it says so.
+
+<details>
+<summary><b>Earlier versions</b></summary>
+
 ### Version 1.2.4 · December 28, 2026
 
 - New look: choosing photos and videos is now on the first screen, and the computer readings are in one line. Press “Details” to see them all.
 - “Tasks” and “Results” are now one page, “Works”: what is being done now is at the top, finished works are below.
 - **Vector.** Two tabs on the home page: “Draw from scratch” and “Make from a photo”. “Works” now shows the pictures themselves.
 - The “AI” page is shorter: one line per service, press it for details. In Settings, the AI keys have their own tab.
-
-<details>
-<summary><b>Earlier versions</b></summary>
 
 ### Version 1.2.3 · December 27, 2026
 
