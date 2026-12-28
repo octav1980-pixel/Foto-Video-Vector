@@ -36,6 +36,18 @@ Three clips, half a minute each. Click a picture.
 
 On the left is the picture before editing, on the right is the app’s result. You choose the style.
 
+## Coming soon: photo editing based on lessons by Sergio Korsar
+
+![Coming soon to Photo: editing based on lessons by Sergio Korsar](images/skoro_korsar_en.jpg)
+
+The Photo program will get editing based on the lessons of photographer **Sergio Korsar**, with his permission. I learned photo editing from his videos myself.
+
+I am still working on it. There is no date yet: I will release it when I am happy with the result. The update will arrive by itself.
+
+**Sergio, thank you** for your lessons, for sharing your experience, and for allowing me to use it in the program.
+
+See how he edits photos in his own lessons (in Russian): [Sergio Korsar's website](https://sergkorsar.ru) · [YouTube channel](https://www.youtube.com/@sergkorsar)
+
 ## Video: a clip from your photos
 
 [![Part of a clip the app made from 12 autumn photos](images/video_primer.webp)](https://cdn.jsdelivr.net/gh/octav1980-pixel/Foto-Video-Vector@main/video/video_primer.mp4)
