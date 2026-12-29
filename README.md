@@ -113,12 +113,16 @@ If you add your own keys of cloud AIs (Gemini and others), the app sends them re
 
 ## What’s new
 
-### Version 1.2.5 · December 28, 2026
+### Version 1.2.6 · December 29, 2026
 
-- Fixed: no more empty “Latest works” card, the top line is aligned with the windows on a large screen, and while the app is working it says so.
+- Bug fixes.
 
 <details>
 <summary><b>Earlier versions</b></summary>
+
+### Version 1.2.5 · December 28, 2026
+
+- Fixed: no more empty “Latest works” card, the top line is aligned with the windows on a large screen, and while the app is working it says so.
 
 ### Version 1.2.4 · December 28, 2026
 
